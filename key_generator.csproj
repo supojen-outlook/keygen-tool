@@ -7,6 +7,11 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>keygen-tool</ToolCommandName>
+  <PackageId>MyKeyGenerator</PackageId> </PropertyGroup>
+
   <ItemGroup>
     <!-- 添加命令行參數解析庫 -->
     <PackageReference Include="System.CommandLine" Version="2.0.0-beta4.22272.1" />
